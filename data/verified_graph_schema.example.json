@@ -1,0 +1,11 @@
+{
+  "mode": "VERIFIED_PEDESTRIAN",
+  "reviewed": false,
+  "notes": "TEMPLATE ONLY. Change reviewed to true ONLY following a documented manual audit; do not add speculative connections.",
+  "nodes": [
+    {"id": "entrance_id", "name": "Verified entrance name", "map_xy": [0.5, 0.5], "source": "source URL or survey reference"}
+  ],
+  "edges": [
+    {"a": "entrance_id", "b": "another_verified_id", "meters": 0, "method": "survey / calibrated map measurement", "source": "source URL or survey reference", "bidirectional": true}
+  ]
+}

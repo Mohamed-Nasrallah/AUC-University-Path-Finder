@@ -1,0 +1,25 @@
+{
+  "mode": "DEMO_ONLY",
+  "disclaimer": "Synthetic network for algorithm testing. These are NOT actual AUC paths, coordinates or distances. Costs are illustrative units, not meters.",
+  "nodes": [
+    {"id":"N1","name":"AUC Library","x":1,"y":7},
+    {"id":"N2","name":"School of Sciences and Engineering","x":3,"y":8},
+    {"id":"N3","name":"Campus Center","x":6,"y":7},
+    {"id":"N4","name":"Administration Building","x":8,"y":8},
+    {"id":"N5","name":"Mostafa Core Academic Center","x":4,"y":5},
+    {"id":"N6","name":"Bartlett Plaza","x":6,"y":4},
+    {"id":"N7","name":"University Garden","x":8,"y":3},
+    {"id":"N8","name":"AUC Center for the Arts (name unverified)","x":2,"y":3},
+    {"id":"N9","name":"AUC Portal","x":1,"y":1},
+    {"id":"N10","name":"Americana Food Court (unverified)","x":5,"y":1}
+  ],
+  "edges": [
+    {"a":"N1","b":"N2","weight":3},{"a":"N2","b":"N3","weight":4},
+    {"a":"N3","b":"N4","weight":3},{"a":"N1","b":"N5","weight":5},
+    {"a":"N2","b":"N5","weight":4},{"a":"N5","b":"N6","weight":3},
+    {"a":"N6","b":"N3","weight":4},{"a":"N6","b":"N7","weight":4},
+    {"a":"N7","b":"N4","weight":6},{"a":"N8","b":"N5","weight":4},
+    {"a":"N8","b":"N9","weight":3},{"a":"N9","b":"N10","weight":6},
+    {"a":"N10","b":"N7","weight":5},{"a":"N10","b":"N6","weight":4}
+  ]
+}

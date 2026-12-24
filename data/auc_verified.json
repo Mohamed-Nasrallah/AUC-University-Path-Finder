@@ -1,0 +1,110 @@
+{
+  "campus": "AUC New Cairo",
+  "source_map": "https://dir.aucegypt.edu/files/NCmap.pdf",
+  "source_note": "Illustrated map confirms labeled landmarks, not current access or walking distances.",
+  "locations": [
+    {
+      "id": "N1",
+      "requested_name": "AUC Library",
+      "map_label": "Library",
+      "map_number": 14,
+      "status": "possible_name_match_needs_current_verification",
+      "coordinates": null,
+      "entrances": [],
+      "source": "https://dir.aucegypt.edu/files/NCmap.pdf"
+    },
+    {
+      "id": "N2",
+      "requested_name": "School of Sciences and Engineering",
+      "map_label": "School of Sciences and Engineering",
+      "map_number": 12,
+      "status": "confirmed_on_referenced_pdf_map",
+      "coordinates": null,
+      "entrances": [],
+      "source": "https://dir.aucegypt.edu/files/NCmap.pdf"
+    },
+    {
+      "id": "N3",
+      "requested_name": "Campus Center",
+      "map_label": "Campus Center",
+      "map_number": 16,
+      "status": "confirmed_on_referenced_pdf_map",
+      "coordinates": null,
+      "entrances": [],
+      "source": "https://dir.aucegypt.edu/files/NCmap.pdf"
+    },
+    {
+      "id": "N4",
+      "requested_name": "Administration Building",
+      "map_label": "Administration Building",
+      "map_number": 9,
+      "status": "confirmed_on_referenced_pdf_map",
+      "coordinates": null,
+      "entrances": [],
+      "source": "https://dir.aucegypt.edu/files/NCmap.pdf"
+    },
+    {
+      "id": "N5",
+      "requested_name": "Mostafa Core Academic Center",
+      "map_label": "Mostafa Core Academic Center",
+      "map_number": 11,
+      "status": "confirmed_on_referenced_pdf_map",
+      "coordinates": null,
+      "entrances": [],
+      "source": "https://dir.aucegypt.edu/files/NCmap.pdf"
+    },
+    {
+      "id": "N6",
+      "requested_name": "Bartlett Plaza",
+      "map_label": "Bartlett Plaza",
+      "map_number": 13,
+      "status": "confirmed_on_referenced_pdf_map",
+      "coordinates": null,
+      "entrances": [],
+      "source": "https://dir.aucegypt.edu/files/NCmap.pdf"
+    },
+    {
+      "id": "N7",
+      "requested_name": "University Garden",
+      "map_label": "University Garden",
+      "map_number": 10,
+      "status": "confirmed_on_referenced_pdf_map",
+      "coordinates": null,
+      "entrances": [],
+      "source": "https://dir.aucegypt.edu/files/NCmap.pdf"
+    },
+    {
+      "id": "N8",
+      "requested_name": "AUC Center for the Arts",
+      "map_label": "Performing and Visual Arts Building",
+      "map_number": 6,
+      "status": "possible_name_match_needs_current_verification",
+      "coordinates": null,
+      "entrances": [],
+      "source": "https://dir.aucegypt.edu/files/NCmap.pdf"
+    },
+    {
+      "id": "N9",
+      "requested_name": "AUC Portal",
+      "map_label": "Portal",
+      "map_number": 5,
+      "status": "possible_name_match_needs_current_verification",
+      "coordinates": null,
+      "entrances": [],
+      "source": "https://dir.aucegypt.edu/files/NCmap.pdf"
+    },
+    {
+      "id": "N10",
+      "requested_name": "Americana Food Court",
+      "map_label": null,
+      "map_number": null,
+      "status": "not_found_on_referenced_pdf_map",
+      "coordinates": null,
+      "entrances": [],
+      "source": null
+    }
+  ],
+  "walkway_nodes": [],
+  "walkway_edges": [],
+  "verified_routing_ready": false
+}
